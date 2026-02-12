@@ -24,10 +24,17 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
-        name="explore"
+        name="table"
         options={{
-          title: 'Explore',
-          tabBarIcon: ({ color }) => <IconSymbol size={28} name="paperplane.fill" color={color} />,
+          title: 'table',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="multiply" color={color} />,
+        }}
+      />
+      <Tabs.Screen
+        name="lessthan"
+        options={{
+          title: 'lessthan',
+          tabBarIcon: ({ color }) => <IconSymbol size={28} name="lessthan" color={color} />,
         }}
       />
     </Tabs>
